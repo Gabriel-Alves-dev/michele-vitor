@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Michele Vity & Vitor Manoel | Dança de salão na Baixada Fluminense</title>
+<meta name="description" content="Michele Vity e Vitor Manoel, professores e dançarinos de dança de salão. MV Studio de Danças, Gafieira Retrô e Samba x Bolero.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#04170f">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Michele Vity &amp; Vitor Manoel | Dança de salão">
+<meta property="og:description" content="Samba de gafieira e bolero. Aulas no MV Studio, coreografias e o evento Samba x Bolero.">
+<meta property="og:url" content="https://michele-vitor.vercel.app/">
+<meta property="og:image" content="https://michele-vitor.vercel.app/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Michele Vity e Vitor Manoel dançando, de verde e amarelo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://michele-vitor.vercel.app/assets/og.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 48 48%27%3E%3Crect width=%2748%27 height=%2748%27 rx=%2710%27 fill=%27%2304170f%27/%3E%3Ctext x=%2724%27 y=%2732%27 font-size=%2722%27 font-family=%27serif%27 font-style=%27italic%27 text-anchor=%27middle%27 fill=%27%23f6c523%27%3EMV%3C/text%3E%3C/svg%3E">
+<link rel="preload" as="image" href="assets/casal.webp" type="image/webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter+Tight:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#04170f; --bg2:#072a1c; --verde:#0f6b3f; --verde2:#14894f;
+  --sol:#f6c523; --sol2:#ffe58a; --ivory:#f1ecdc; --ink:#0a2a1c; --mute:#b6d0c2;
+  --serif:"Instrument Serif","Times New Roman",serif;
+  --sans:"Inter Tight",system-ui,sans-serif;
+  --solgrad:linear-gradient(180deg,#ffe58a 0%,#f6c523 50%,#d99c0c 100%);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%;background:var(--bg);scroll-behavior:smooth}
+body{background:var(--bg);color:#fff;font-family:var(--sans);font-size:16px;line-height:1.5;overflow-x:clip;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+img{display:block;max-width:100%}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:focus-visible{outline:3px solid var(--sol);outline-offset:3px}
+em{font-style:italic;font-weight:400;background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.08em}
+
+/* ---------- hero ---------- */
+.hero{position:relative;z-index:2;overflow-x:clip;isolation:isolate;
+  background:radial-gradient(90% 46% at 50% 22%,#15854d 0%,#0c5a36 40%,#07301f 72%,#03120b 100%)}
+.hero-in{max-width:520px;margin:0 auto;position:relative;padding:0 24px 112px;display:flex;flex-direction:column;align-items:center;text-align:center}
+.mono{position:absolute;z-index:0;top:-3%;right:-18%;font-family:var(--serif);font-style:italic;font-weight:400;font-size:min(112vw,600px);line-height:.9;letter-spacing:-.03em;
+  background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent;opacity:.9;pointer-events:none;user-select:none;white-space:nowrap}
+.foto{position:relative;z-index:1;width:min(100%,400px);margin-top:30px}
+.foto img{width:100%;height:auto}
+h1{position:relative;z-index:2;margin-top:-118px;font-family:var(--serif);font-weight:400;font-size:clamp(60px,21vw,100px);line-height:.88;letter-spacing:-.025em}
+h1 em{display:block}
+.cargo{position:relative;z-index:2;margin-top:18px;font-size:12px;font-weight:300;letter-spacing:.4em;text-transform:uppercase;text-wrap:balance;max-width:20em;color:#e6f6ec}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:14px;min-height:60px;padding:0 12px 0 28px;border-radius:999px;background:linear-gradient(90deg,#ffd24a,#f6c523 55%,#ffd95e);color:#0a2a1c;font-weight:800;font-size:14px;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 8px 28px rgba(246,197,35,.22);transition:transform .25s,box-shadow .25s}
+.btn i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--ivory);flex:none}
+.btn i svg{width:16px;height:16px;stroke:#0a2a1c;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 34px rgba(246,197,35,.34)}
+.hero .btn{position:relative;z-index:2;margin-top:26px;width:100%;max-width:360px}
+.selo{position:absolute;z-index:3;left:50%;bottom:-1px;width:92px;height:92px;margin-left:-46px;transform:translateY(46px)}
+.selo svg{width:100%;height:100%}
+.selo .ring{transform-origin:50% 50%;animation:gira 40s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+
+/* ---------- links ---------- */
+.links{position:relative;background:linear-gradient(180deg,#062a1b 0%,#04200f 0%,#04170f 100%);padding:84px 16px 20px}
+.wrap{max-width:520px;margin:0 auto}
+.card{position:relative;display:grid;grid-template-columns:1.08fr .92fr;min-height:196px;background:var(--ivory);color:var(--ink);border-radius:6px;overflow:hidden;margin-bottom:14px;transition:transform .3s}
+.card:hover{transform:translateY(-3px)}
+.card .t{position:relative;z-index:2;padding:22px 0 20px 20px;display:flex;flex-direction:column;align-items:flex-start;justify-content:center;gap:6px}
+.rot{font-size:9.5px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:#47665a}
+.card h2{font-family:var(--serif);font-weight:400;font-size:clamp(32px,10vw,42px);line-height:.95;letter-spacing:-.02em;color:#17402e}
+.card h2 em{background:linear-gradient(180deg,#1aa25e,#0f6b3f);-webkit-background-clip:text;background-clip:text;color:transparent}
+.card .sub{font-size:12.5px;line-height:1.35;color:#47665a;max-width:15em}
+.card .btn{min-height:44px;padding:0 6px 0 16px;font-size:10.5px;gap:10px;margin-top:10px;box-shadow:none}
+.card .btn i{width:30px;height:30px}.card .btn i svg{width:13px;height:13px}
+.card .p{position:relative;min-height:100%}
+.card .p img{position:absolute;z-index:1;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--pos,50% 20%);
+  -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 34%);mask-image:linear-gradient(90deg,transparent 0,#000 34%)}
+.card .arco{position:absolute;z-index:1;right:-30%;top:50%;width:92%;aspect-ratio:1;border-radius:50%;border:3px solid var(--sol);transform:translateY(-50%);opacity:.95;pointer-events:none}
+.card.ig{min-height:96px;grid-template-columns:1fr auto}
+.card.ig .t{flex-direction:row;align-items:center;gap:14px;padding:16px 16px 16px 20px;justify-content:flex-start}
+.card.ig .ico{width:34px;height:34px;flex:none;stroke:#17402e;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card.ig h2{font-size:clamp(22px,7vw,28px);color:#17402e}
+.card.ig .go{align-self:center;margin-right:16px}
+.card.ig .go i{display:grid;place-items:center;width:38px;height:38px;border-radius:50%;background:var(--sol)}
+.card.ig .go svg{width:14px;height:14px;stroke:#0a2a1c;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+
+/* turmas */
+.turmas{margin:-4px 0 14px;border:1px solid rgba(246,197,35,.55);border-radius:6px;background:rgba(7,42,28,.75)}
+.turmas summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:space-between;min-height:58px;padding:0 18px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sol2)}
+.turmas summary::-webkit-details-marker{display:none}
+.turmas summary svg{width:16px;height:16px;stroke:var(--sol);fill:none;stroke-width:2;transition:transform .25s}
+.turmas[open] summary svg{transform:rotate(180deg)}
+.turmas .corpo{padding:4px 18px 20px;display:grid;gap:14px}
+.turma{padding-top:14px;border-top:1px solid rgba(246,197,35,.25)}
+.turma b{display:block;font-family:var(--serif);font-weight:400;font-size:32px;letter-spacing:-.015em;line-height:1.05}
+.turma b em{font-size:inherit}
+.turma span{display:block;margin-top:4px;font-size:14px;color:var(--mute)}
+.info{font-size:14px;color:var(--mute);line-height:1.55}
+.info strong{color:#fff;font-weight:700}
+.turmas .btn{min-height:52px;width:100%;margin-top:4px;font-size:12px}
+
+/* faixa */
+.faixa{position:relative;background:var(--sol);color:#0a2a1c;overflow:hidden;transform:rotate(-1.4deg);margin:34px -8px 0;padding:14px 0;border-block:2px solid #0a2a1c}
+.faixa .trilho{display:flex;width:max-content;animation:corre 30s linear infinite}
+.faixa span{font-family:var(--serif);font-style:italic;font-size:34px;line-height:1;padding-right:34px;white-space:nowrap}
+.faixa span::after{content:"\2726";font-family:var(--sans);font-style:normal;font-size:16px;margin-left:34px;vertical-align:middle}
+@keyframes corre{to{transform:translateX(-50%)}}
+
+/* sobre */
+.sobre{position:relative;background:linear-gradient(180deg,#04170f 0%,#05190f 100%);padding:70px 24px 8px;text-align:center}
+.sobre .rot,.rotulo{font-size:11px;font-weight:500;letter-spacing:.34em;text-transform:uppercase;color:var(--sol)}
+.sobre blockquote{margin:16px auto 0;max-width:11em;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(42px,13vw,62px);line-height:1;letter-spacing:-.015em}
+.sobre blockquote span{background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sobre cite{display:block;margin-top:14px;font-style:normal;font-size:12.5px;color:#8fb3a1}
+.sobre p.lead{margin:22px auto 0;max-width:27em;font-size:15.5px;line-height:1.65;color:var(--mute)}
+.corpo-sobre{background:#05190f}
+.nums{position:relative;max-width:520px;margin:0 auto;padding:56px 20px 8px;overflow:hidden;container-type:inline-size}
+.gigante{font-family:var(--serif);font-style:italic;font-size:70cqw;line-height:.8;letter-spacing:-.03em;background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent;padding-right:.1em;width:max-content}
+.frase{margin-top:14px;font-family:var(--serif);font-size:clamp(34px,11.5cqw,52px);line-height:.98;letter-spacing:-.015em}
+.frase em{font-size:inherit}
+.dados{margin-top:34px;list-style:none;display:grid}
+.dados li{display:grid;grid-template-columns:136px 1fr;align-items:center;gap:14px;padding:18px 0;border-top:1px solid rgba(246,197,35,.55)}
+.dados li:last-child{border-bottom:1px solid rgba(246,197,35,.55)}
+.dados b{font-family:var(--serif);font-weight:400;font-size:64px;line-height:.9;letter-spacing:-.02em;background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent}
+.dados span{font-size:14px;line-height:1.45;color:#dcf0e5}
+.bloco{max-width:520px;margin:0 auto;padding:62px 20px 6px}
+.titulo{margin-top:12px;font-family:var(--serif);font-weight:400;font-size:clamp(58px,19vw,92px);line-height:.9;letter-spacing:-.02em}
+.texto{margin-top:18px;font-size:15.5px;line-height:1.65;color:#cfe5d8}
+.texto strong{color:var(--sol2);font-weight:600}
+.retrato{position:relative;isolation:isolate;margin:40px auto 0;width:min(84%,330px)}
+.retrato::before{content:"";position:absolute;z-index:-1;inset:-12px -12px 12px 12px;border:1px solid var(--sol);border-radius:999px 999px 10px 10px}
+.retrato img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:999px 999px 10px 10px}
+.legenda{margin-top:14px;font-size:12.5px;line-height:1.4;color:#8fb3a1;text-align:center}
+.larga{margin:34px 0 0}
+.larga img{width:100%;height:auto;border-radius:6px}
+.larga figcaption{margin-top:10px;font-size:12.5px;line-height:1.4;color:#8fb3a1}
+.link-texto{display:inline-flex;align-items:center;gap:8px;margin-top:20px;min-height:44px;font-size:12px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--sol2);border-bottom:1px solid var(--sol)}
+
+/* x1: samba x bolero */
+.x1{position:relative;margin-top:34px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.x1 figure{position:relative;overflow:hidden;border-radius:6px;aspect-ratio:3/4.2}
+.x1 img{width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+.x1 figcaption{position:absolute;left:0;right:0;bottom:0;padding:44px 12px 12px;font-family:var(--serif);font-size:clamp(34px,10vw,48px);line-height:.9;letter-spacing:-.02em;background:linear-gradient(180deg,transparent,rgba(3,18,11,.88))}
+.x1 .bol figcaption{background:linear-gradient(180deg,transparent,rgba(58,14,40,.9))}
+.x1 .disco{position:absolute;z-index:3;left:50%;top:50%;width:76px;height:76px;margin:-38px 0 0 -38px;border-radius:50%;background:var(--sol);color:#0a2a1c;display:grid;place-items:center;font-family:var(--sans);font-weight:800;font-size:25px;letter-spacing:-.02em;border:3px solid #05190f;animation:gira 24s linear infinite}
+.x1 .disco b{font-weight:800;display:block;animation:gira 24s linear infinite reverse}
+.x1 .sam.rv{transform:translateX(-28px)}.x1 .bol.rv{transform:translateX(28px)}
+.x1 .sam.rv.on,.x1 .bol.rv.on{transform:none}
+
+/* lista de palcos */
+.cidades{margin-top:30px;list-style:none;border-top:1px solid rgba(246,197,35,.35)}
+.cidades li{display:grid;grid-template-columns:44px 1fr;align-items:baseline;gap:8px;padding:15px 0 13px;border-bottom:1px solid rgba(246,197,35,.35)}
+.cidades i{font-family:var(--serif);font-size:26px;color:var(--sol);font-style:normal}
+.cidades b{font-family:var(--serif);font-weight:400;font-size:clamp(28px,8.6vw,38px);line-height:1;letter-spacing:-.015em}
+.cidades span{grid-column:2;font-size:10.5px;font-weight:500;letter-spacing:.22em;text-transform:uppercase;color:#8fb3a1}
+.fim{position:relative;margin-top:70px;background:var(--sol);color:#0a2a1c;padding:54px 20px 44px;overflow:hidden;container-type:inline-size}
+.fim-in{max-width:520px;margin:0 auto}
+.fim .g{font-family:var(--serif);font-size:23cqw;line-height:.84;letter-spacing:-.03em}
+.fim .g em{white-space:nowrap}
+.fim .g em{font-size:inherit;background:none;-webkit-text-fill-color:#fff;color:#fff}
+.fim small{display:block;margin-top:20px;max-width:22em;font-size:14px;line-height:1.45;font-weight:500}
+.fim .btn{margin-top:24px;width:100%;background:#0a2a1c;color:var(--sol2);box-shadow:none}
+.fim .btn i{background:var(--sol)}
+.rodape{background:#03120b;padding:34px 24px calc(34px + env(safe-area-inset-bottom));text-align:center;font-size:12.5px;line-height:1.55;color:#8fb3a1;border-top:1px solid rgba(246,197,35,.18)}
+.rodape .mc{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1;letter-spacing:-.02em;background:var(--solgrad);-webkit-background-clip:text;background-clip:text;color:transparent;margin-bottom:10px}
+
+/* entrada */
+.rv{opacity:0;transform:translateY(14px);transition:opacity .7s ease,transform .7s ease;transition-delay:var(--d,0s)}
+.rv.on{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .rv,.x1 .sam.rv,.x1 .bol.rv{opacity:1;transform:none;transition:none}
+  .selo .ring,.faixa .trilho,.x1 .disco,.x1 .disco b{animation:none}
+  .btn,.card{transition:none}
+}
+@media (min-width:900px){
+  .hero-in{max-width:1180px;min-height:780px;padding:0 48px 150px;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr auto auto 1fr;column-gap:24px;align-items:center;text-align:left}
+  .foto{grid-column:2;grid-row:1/5;justify-self:end;width:min(100%,560px);margin-top:36px}
+  h1{grid-column:1;grid-row:2;margin:0;font-size:clamp(84px,8.4vw,124px)}
+  .cargo{grid-column:1;grid-row:3;max-width:none;margin-top:18px}
+  .hero .btn{grid-column:1;grid-row:4;align-self:start;justify-self:start;margin-top:30px}
+  .mono{right:-3%;top:-6%;font-size:640px}
+}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="mono" aria-hidden="true">MV</div>
+  <div class="hero-in">
+    <div class="foto rv" style="--d:.05s"><img src="assets/casal.webp" width="750" height="1105" alt="Michele Vity e Vitor Manoel dançando, ela de vestido verde e ele de colete amarelo" fetchpriority="high"></div>
+    <h1 class="rv" style="--d:.15s">Michele<em>&amp; Vitor</em></h1>
+    <p class="cargo rv" style="--d:.22s">Samba de gafieira e bolero</p>
+    <a class="btn rv" style="--d:.3s" href="#links">Links úteis abaixo <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></a>
+  </div>
+  <div class="selo" aria-hidden="true">
+    <svg viewBox="0 0 92 92">
+      <circle cx="46" cy="46" r="45" fill="#04170f" stroke="rgba(246,197,35,.35)"/>
+      <defs><path id="c" d="M46 46 m-34 0 a34 34 0 1 1 68 0 a34 34 0 1 1 -68 0"/></defs>
+      <g class="ring"><text font-family="Inter Tight,sans-serif" font-size="6.6" fill="#f6c523"><textPath href="#c" textLength="207" lengthAdjust="spacing">MICHELE &amp; VITOR · DANÇA DE SALÃO ·</textPath></text></g>
+      <text x="46" y="55" text-anchor="middle" font-family="Instrument Serif,serif" font-style="italic" font-size="30" fill="#f6c523" letter-spacing="-1">MV</text>
+    </svg>
+  </div>
+</header>
+
+<main id="links" class="links">
+  <div class="wrap">
+
+    <a class="card rv" href="https://www.instagram.com/mvstudiodedancas/" target="_blank" rel="noopener">
+      <div class="t">
+        <span class="rot">[ Aulas ]</span>
+        <h2>MV<br><em>Studio</em></h2>
+        <span class="sub">Gafieira Kids, forró e mais</span>
+        <span class="btn">Ver o studio <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></span>
+      </div>
+      <div class="p"><div class="arco"></div><img src="assets/card-aula.webp" width="900" height="1013" alt="Michele Vity e Vitor Manoel de costas um para o outro, de verde e amarelo" style="--pos:50% 26%" loading="lazy"></div>
+    </a>
+
+    <details class="turmas rv">
+      <summary>Ver turmas e horários <svg viewBox="0 0 16 16"><path d="m3 6 5 5 5-5"/></svg></summary>
+      <div class="corpo">
+        <div class="turma"><b>Gafieira <em>Kids</em></b><span>Aos sábados, das 9h às 10h. Aulas gratuitas, segundo o cartaz do projeto.</span></div>
+        <div class="turma"><b>Forró <em>raiz</em></b><span>Às segundas, das 18h às 19h30. Com Anjo Alves e Luana Santos. Para quem está começando e para quem já dança.</span></div>
+        <p class="info"><strong>Horários vindos do Instagram do studio.</strong> Confirme no Direct antes de ir, porque podem ter mudado.</p>
+        <a class="btn" href="https://ig.me/m/michelevitordance" target="_blank" rel="noopener">Confirmar no Direct <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></a>
+      </div>
+    </details>
+
+    <a class="card rv" href="https://ig.me/m/michelevitordance" target="_blank" rel="noopener">
+      <div class="t">
+        <span class="rot">[ Coreografia ]</span>
+        <h2>Casamento<br><em>e festas</em></h2>
+        <span class="sub">Coreografias para casamentos e 15 anos</span>
+        <span class="btn">Falar no Direct <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></span>
+      </div>
+      <div class="p"><div class="arco"></div><img src="assets/card-casamento.webp" width="860" height="1033" alt="Michele Vity e Vitor Manoel de branco e prata em pose de dança" style="--pos:50% 22%" loading="lazy"></div>
+    </a>
+
+    <a class="card rv" href="https://www.instagram.com/sambaxbolero/" target="_blank" rel="noopener">
+      <div class="t">
+        <span class="rot">[ Evento ]</span>
+        <h2>Samba<br><em>x Bolero</em></h2>
+        <span class="sub">O X1 Oficina de Samba x Bolero, na Baixada</span>
+        <span class="btn">Ver o evento <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></span>
+      </div>
+      <div class="p"><div class="arco"></div><img src="assets/card-x1.webp" width="760" height="912" alt="Michele Vity e Vitor Manoel em pose de bolero, de rosa e prata" style="--pos:50% 20%" loading="lazy"></div>
+    </a>
+
+    <a class="card ig rv" href="https://www.instagram.com/michelevitordance/" target="_blank" rel="noopener">
+      <div class="t">
+        <svg class="ico" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".6" fill="#17402e"/></svg>
+        <div><span class="rot">[ Instagram ]</span><h2>@michelevitordance</h2></div>
+      </div>
+      <span class="go"><i><svg viewBox="0 0 16 16"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></i></span>
+    </a>
+
+  </div>
+
+  <div class="faixa" aria-hidden="true"><div class="trilho">
+    <span>samba de gafieira</span><span>bolero</span><span>forró</span><span>gafieira retrô</span><span>samba x bolero</span><span>samba de gafieira</span><span>bolero</span><span>forró</span><span>gafieira retrô</span><span>samba x bolero</span>
+  </div></div>
+</main>
+
+<section class="sobre">
+  <span class="rot">[ Sobre ]</span>
+  <blockquote class="rv"><span>Ensinar dança é também formar pessoas</span></blockquote>
+  <cite class="rv">Vitor Manoel e Michele Vity, no Instagram</cite>
+  <p class="lead rv">Professores, dançarinos, coreógrafos e promoters de dança de salão, Michele Vity e Vitor Manoel dançam samba de gafieira e bolero e representam a Baixada Fluminense nos bailes e nos palcos.</p>
+</section>
+
+<div class="corpo-sobre">
+
+  <section class="nums">
+    <div class="gigante rv" aria-hidden="true" data-n="3">0</div>
+    <p class="frase rv">projetos próprios <em>de dança de salão</em></p>
+    <p class="texto rv" style="margin-top:14px">MV Studio de Danças, Gafieira Retrô e X1 Oficina de Samba x Bolero, todos assinados pelo casal.</p>
+    <ul class="dados">
+      <li class="rv"><b data-n="2">0</b><span>ritmos frente a frente no X1, o evento deles: samba e bolero</span></li>
+      <li class="rv"><b data-n="2011">0</b><span>ano em que o Vitor começou na dança de salão, segundo o perfil dele no DanceFlix</span></li>
+      <li class="rv"><b data-n="1">0</b><span>ano de Gafieira Retrô, comemorado em 28 de março, depois de ganhar homenagem entre os melhores eventos de 2025</span></li>
+    </ul>
+  </section>
+
+  <section class="bloco">
+    <p class="rotulo rv">[ quem são ]</p>
+    <p class="texto rv">Vitor Manoel e Michele Vity formam um casal de dança de salão. Dão aulas, fazem coreografias, apresentam samba de gafieira e <strong>bolero</strong> e produzem eventos. Já celebraram um ano de parceria na pista.</p>
+    <p class="texto rv">Vitor tem registro profissional de dança (DRT) e conta, no DanceFlix, apresentações no <strong>Bom Dia Rio</strong>, da TV Globo, na rádio Pop Rio FM e na TV Madureira, além de coreografias de casamento e de 15 anos.</p>
+    <figure class="retrato rv">
+      <img src="assets/sobre-quem.webp" width="960" height="1280" alt="Michele Vity e Vitor Manoel de branco, em pose de dança, sobre fundo claro" loading="lazy">
+    </figure>
+    <p class="legenda rv">Michele Vity e Vitor Manoel</p>
+  </section>
+
+  <section class="bloco">
+    <p class="rotulo rv">[ o evento ]</p>
+    <h2 class="titulo rv">samba<br><em>x bolero</em></h2>
+    <p class="texto rv">O <strong>X1 Oficina de Samba x Bolero</strong> foi criado para ser um grande evento da Baixada Fluminense, reunindo dançarinos de todo o Rio. O casal assina a ideia, e o perfil mostra edições em Belford Roxo, na Pavuna e em Petrópolis.</p>
+    <div class="x1">
+      <figure class="sam rv"><img src="assets/x1-samba.webp" width="1000" height="1333" alt="Michele Vity em um mergulho de samba, de vestido verde, com Vitor Manoel de colete amarelo" loading="lazy"><figcaption>Samba</figcaption></figure>
+      <figure class="bol rv"><img src="assets/x1-bolero.webp" width="900" height="1201" alt="Michele Vity e Vitor Manoel abraçados, de rosa e prata, em pose de bolero" loading="lazy"><figcaption>Bolero</figcaption></figure>
+      <div class="disco" aria-hidden="true"><b>X1</b></div>
+    </div>
+    <a class="link-texto rv" href="https://www.instagram.com/sambaxbolero/" target="_blank" rel="noopener">Ver @sambaxbolero</a>
+  </section>
+
+  <section class="bloco">
+    <p class="rotulo rv">[ para os pequenos ]</p>
+    <h2 class="titulo rv">gafieira<br><em>kids</em></h2>
+    <p class="texto rv">Projeto do MV Studio para crianças. Além dos passos, a turma aprende <strong>disciplina, respeito, musicalidade, trabalho em equipe e confiança</strong>. Segundo o cartaz, as aulas são gratuitas, aos sábados, das 9h às 10h.</p>
+    <figure class="larga rv">
+      <img src="assets/kids.webp" width="1100" height="1198" alt="Cartaz do projeto Gafieira Kids, do M&V Studio de Danças, com Michele Vity e Vitor Manoel" loading="lazy">
+      <figcaption>Cartaz do projeto, publicado no Instagram do casal.</figcaption>
+    </figure>
+  </section>
+
+  <section class="bloco">
+    <p class="rotulo rv">[ palcos e homenagens ]</p>
+    <h2 class="titulo rv">pista<br><em>e palco</em></h2>
+    <p class="texto rv">Do samba de gafieira ao bolero, o casal soma apresentações, convites para ensinar e homenagens de eventos da dança de salão.</p>
+    <figure class="larga rv">
+      <img src="assets/larga.webp" width="1400" height="934" alt="Michele Vity e Vitor Manoel em um passo de dança no palco, vestidos de verde e amarelo" loading="lazy">
+      <figcaption>Em verde e amarelo, no clima da Copa. Foto: arquivo do casal.</figcaption>
+    </figure>
+    <ul class="cidades">
+      <li class="rv"><i>01</i><b>Troféu Elite Carioca 2026</b><span>Homenagem</span></li>
+      <li class="rv"><i>02</i><b>Centro Coreográfico</b><span>Apresentação de samba de gafieira</span></li>
+      <li class="rv"><i>03</i><b>Congresso Nacional de Bolero</b><span>Participação</span></li>
+      <li class="rv"><i>04</i><b>Gafieira Retrô</b><span>Primeira homenagem, melhores eventos de 2025</span></li>
+      <li class="rv"><i>05</i><b>Podcast da Bandy</b><span>Entrevista sobre a trajetória</span></li>
+      <li class="rv"><i>06</i><b>Live sobre a Baixada e o subúrbio</b><span>Debate sobre dança de salão</span></li>
+    </ul>
+  </section>
+
+  <section class="fim">
+    <div class="fim-in">
+      <p class="g rv">Fale<br><em>com a gente</em></p>
+      <small class="rv">Aulas, coreografias e eventos de dança de salão.</small>
+      <a class="btn rv" id="fim-btn" href="https://ig.me/m/michelevitordance" target="_blank" rel="noopener">Falar no Direct <i><svg viewBox="0 0 16 16"><path d="M3.5 5.5 8 10l4.5-4.5M3.5 11.5h9"/></svg></i></a>
+    </div>
+  </section>
+
+</div>
+
+<footer class="rodape">
+  <div class="mc">MV</div>
+  Michele Vity &amp; Vitor Manoel · Página criada pela BarbaLabs (protótipo)<br>
+  Fotos do Instagram do casal. Créditos do ensaio de estúdio a confirmar.
+</footer>
+
+<script>
+(function(){
+  var els=[].slice.call(document.querySelectorAll('.rv'));
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function conta(b){
+    var n=+b.dataset.n;if(reduce){b.textContent=n;return}
+    var t0=performance.now(),d=1100;
+    (function f(t){var p=Math.min(1,(t-t0)/d);b.textContent=Math.round(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0);
+  }
+  function tudo(e){e.classList.add('on');if(e.dataset.n)conta(e);e.querySelectorAll('[data-n]').forEach(conta)}
+  if(reduce||!('IntersectionObserver' in window)){
+    els.forEach(function(e){e.classList.add('on')});
+    document.querySelectorAll('[data-n]').forEach(function(b){b.textContent=b.dataset.n});return;
+  }
+  var io=new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){tudo(x.target);io.unobserve(x.target)}})},{threshold:.15});
+  els.forEach(function(e){io.observe(e)});
+  requestAnimationFrame(function(){document.querySelectorAll('.hero .rv').forEach(function(e){e.classList.add('on')})});
+})();
+</script>
+</body>
+</html>
